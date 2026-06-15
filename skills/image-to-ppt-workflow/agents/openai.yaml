@@ -1,0 +1,4 @@
+version: 1
+display_name: Image To PPT Workflow
+short_description: 把图片稳定转换为可编辑 PPT/PPTX 的定制工作流
+default_prompt: 把这张图片做成可编辑 PPT，优先输出 PPTX，并在可行时同时生成 VBA。

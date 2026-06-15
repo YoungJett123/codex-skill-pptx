@@ -1,0 +1,50 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated reconstruction artifacts
+outputs/
+work/
+*.pptx
+*.pptm
+*.ppt
+*.bas
+*.vba
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Keep committed skill assets despite the generated-artifact rules above.
+!skills/**/assets/
+!skills/**/assets/**
+*** Add File: CONTRIBUTING.md
+# Contributing
+
+Contributions are welcome. Keep changes focused on the skill instructions, helper scripts, references, or installation documentation.
+
+Before opening a pull request:
+
+1. Run the Python helper scripts you changed with `--help`.
+2. Avoid committing generated decks, rendered previews, private source images, or local Office outputs.
+3. Keep skill instructions explicit about editability, preserved raster assets, and runtime limitations.
+4. Do not add API keys, personal paths, or private data.
+
+For reconstruction behavior changes, include a short note explaining which part of the workflow is affected: image parsing, manifest generation, coordinate mapping, VBA generation, Office automation, or visual verification.
+*** Add File: SECURITY.md
+# Security Policy
+
+Do not report security issues by opening a public issue if the report includes private images, generated decks with sensitive content, local paths, credentials, or automation logs.
+
+Before publishing examples or test artifacts, remove:
+
+- API keys, tokens, passwords, and cookies.
+- Personal file paths and usernames.
+- Private source images and generated previews.
+- Proprietary logos or screenshots unless you have permission to publish them.
+
+The helper scripts do not require network access. They operate on local files and local Office automation tools.
